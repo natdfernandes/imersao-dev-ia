@@ -1,0 +1,303 @@
+[
+    {
+        "nome": "React",
+        "descricao": "Uma biblioteca JavaScript para construir interfaces de usuário baseadas em componentes declarativos.",
+        "data_criacao": "2013",
+        "link": "https://reactjs.org/",
+        "tags": [
+            "frontend",
+            "biblioteca",
+            "UI",
+            "SPA",
+            "Facebook"
+        ]
+    },
+    {
+        "nome": "Go (Golang)",
+        "descricao": "Linguagem de programação compilada, tipada estaticamente, projetada pelo Google para eficiência e concorrência.",
+        "data_criacao": "2009",
+        "link": "https://golang.org/",
+        "tags": [
+            "linguagem de programação",
+            "backend",
+            "concorrência",
+            "Google"
+        ]
+    },
+    {
+        "nome": "MongoDB",
+        "descricao": "Um banco de dados NoSQL orientado a documentos, conhecido por sua flexibilidade e escalabilidade horizontal.",
+        "data_criacao": "2009",
+        "link": "https://www.mongodb.com/",
+        "tags": [
+            "banco de dados",
+            "NoSQL",
+            "documento",
+            "escalabilidade"
+        ]
+    },
+    {
+        "nome": "Docker",
+        "descricao": "Plataforma que utiliza containers para empacotar aplicações e suas dependências, garantindo ambientes consistentes.",
+        "data_criacao": "2013",
+        "link": "https://www.docker.com/",
+        "tags": [
+            "virtualização",
+            "containers",
+            "DevOps",
+            "CI/CD"
+        ]
+    },
+    {
+        "nome": "Terraform",
+        "descricao": "Ferramenta de Infraestrutura como Código (IaC) que permite provisionar e gerenciar recursos de infraestrutura de forma declarativa.",
+        "data_criacao": "2014",
+        "link": "https://www.terraform.io/",
+        "tags": [
+            "IaC",
+            "infraestrutura",
+            "automação",
+            "DevOps"
+        ]
+    },
+    {
+        "nome": "TypeScript",
+        "descricao": "Um superset tipado estaticamente de JavaScript que compila para JavaScript simples.",
+        "data_criacao": "2012",
+        "link": "https://www.typescriptlang.org/",
+        "tags": [
+            "linguagem de programação",
+            "tipagem estática",
+            "frontend",
+            "backend"
+        ]
+    },
+    {
+        "nome": "Vue.js",
+        "descricao": "Um framework progressivo de JavaScript para a construção de interfaces de usuário reativas.",
+        "data_criacao": "2014",
+        "link": "https://vuejs.org/",
+        "tags": [
+            "frontend",
+            "framework",
+            "reatividade",
+            "SPA"
+        ]
+    },
+    {
+        "nome": "PostgreSQL",
+        "descricao": "Sistema de gerenciamento de banco de dados relacional (SQL) open source, conhecido por sua robustez e conformidade com padrões.",
+        "data_criacao": "1996",
+        "link": "https://www.postgresql.org/",
+        "tags": [
+            "banco de dados",
+            "relacional",
+            "SQL",
+            "open-source"
+        ]
+    },
+    {
+        "nome": "Kafka",
+        "descricao": "Um broker de mensagens distribuído e de alta vazão, usado para construir pipelines de dados em tempo real e aplicações de streaming.",
+        "data_criacao": "2011",
+        "link": "https://kafka.apache.org/",
+        "tags": [
+            "streaming de dados",
+            "mensageria",
+            "distributed system",
+            "real-time"
+        ]
+    },
+    {
+        "nome": "AWS Lambda",
+        "descricao": "Serviço de computação serverless da AWS que permite executar código em resposta a eventos sem provisionar ou gerenciar servidores.",
+        "data_criacao": "2014",
+        "link": "https://aws.amazon.com/lambda/",
+        "tags": [
+            "FaaS",
+            "serverless",
+            "cloud computing",
+            "AWS"
+        ]
+    },
+    {
+        "nome": "Kubernetes",
+        "descricao": "Sistema open-source para automação de deploy, escalonamento e gerenciamento de aplicações em containers.",
+        "data_criacao": "2014",
+        "link": "https://kubernetes.io/",
+        "tags": [
+            "orquestração",
+            "containers",
+            "DevOps",
+            "cloud native"
+        ]
+    },
+    {
+        "nome": "Rust",
+        "descricao": "Linguagem de programação de sistemas focada em segurança, velocidade e concorrência, garantindo segurança de memória.",
+        "data_criacao": "2010",
+        "link": "https://www.rust-lang.org/",
+        "tags": [
+            "linguagem de programação",
+            "sistemas",
+            "performance",
+            "segurança de memória"
+        ]
+    },
+    {
+        "nome": "Spring Boot",
+        "descricao": "Framework que simplifica a criação de aplicações Spring autônomas e prontas para produção, especialmente microserviços.",
+        "data_criacao": "2014",
+        "link": "https://spring.io/projects/spring-boot",
+        "tags": [
+            "framework",
+            "backend",
+            "microservices",
+            "Java ecosystem"
+        ]
+    },
+    {
+        "nome": "Redis",
+        "descricao": "Um banco de dados in-memory de estrutura de dados, usado como cache, broker de mensagens e banco de dados primário.",
+        "data_criacao": "2009",
+        "link": "https://redis.io/",
+        "tags": [
+            "cache",
+            "banco de dados",
+            "in-memory",
+            "key-value"
+        ]
+    },
+    {
+        "nome": "Scrum",
+        "descricao": "Uma estrutura (framework) leve, iterativa e incremental de gerenciamento de projetos ágeis, focada em entregar valor rapidamente.",
+        "data_criacao": "1990",
+        "link": "https://www.scrum.org/",
+        "tags": [
+            "metodologia",
+            "ágil",
+            "gerenciamento de projetos",
+            "desenvolvimento"
+        ]
+    },
+    {
+        "nome": "Webpack",
+        "descricao": "Um module bundler estático para aplicações JavaScript modernas, usado para empacotar e otimizar ativos frontend.",
+        "data_criacao": "2012",
+        "link": "https://webpack.js.org/",
+        "tags": [
+            "module bundler",
+            "tooling",
+            "frontend",
+            "otimização"
+        ]
+    },
+    {
+        "nome": "Flutter",
+        "descricao": "SDK de UI desenvolvido pelo Google para criar aplicações compiladas nativamente para mobile, web e desktop a partir de uma única base de código.",
+        "data_criacao": "2017",
+        "link": "https://flutter.dev/",
+        "tags": [
+            "framework",
+            "desenvolvimento mobile",
+            "UI toolkit",
+            "cross-platform"
+        ]
+    },
+    {
+        "nome": "Kotlin",
+        "descricao": "Linguagem de programação moderna e concisa, estaticamente tipada, que roda na JVM e é a linguagem preferencial para desenvolvimento Android.",
+        "data_criacao": "2011",
+        "link": "https://kotlinlang.org/",
+        "tags": [
+            "linguagem de programação",
+            "JVM",
+            "Android",
+            "backend"
+        ]
+    },
+    {
+        "nome": "Azure",
+        "descricao": "Plataforma de computação em nuvem da Microsoft, oferecendo serviços IaaS, PaaS e SaaS.",
+        "data_criacao": "2010",
+        "link": "https://azure.microsoft.com/",
+        "tags": [
+            "cloud computing",
+            "plataforma",
+            "serviços",
+            "Microsoft"
+        ]
+    },
+    {
+        "nome": "Angular",
+        "descricao": "Framework de desenvolvimento frontend mantido pelo Google para construir Single Page Applications (SPAs) robustas.",
+        "data_criacao": "2016",
+        "link": "https://angular.io/",
+        "tags": [
+            "framework",
+            "frontend",
+            "TypeScript",
+            "Google"
+        ]
+    },
+    {
+        "nome": "Jenkins",
+        "descricao": "Um servidor de automação open-source que suporta a criação, implantação e automação de qualquer projeto.",
+        "data_criacao": "2011",
+        "link": "https://www.jenkins.io/",
+        "tags": [
+            "CI/CD",
+            "automação",
+            "integração contínua",
+            "DevOps"
+        ]
+    },
+    {
+        "nome": "Neo4j",
+        "descricao": "Um banco de dados NoSQL de grafo que armazena dados em nós e arestas, otimizado para consultas de relacionamentos complexos.",
+        "data_criacao": "2007",
+        "link": "https://neo4j.com/",
+        "tags": [
+            "banco de dados",
+            "NoSQL",
+            "grafo",
+            "analytics"
+        ]
+    },
+    {
+        "nome": "Helm",
+        "descricao": "O gerenciador de pacotes padrão para Kubernetes, que ajuda a definir, instalar e fazer upgrade de aplicações Kubernetes.",
+        "data_criacao": "2016",
+        "link": "https://helm.sh/",
+        "tags": [
+            "gerenciador de pacotes",
+            "Kubernetes",
+            "DevOps",
+            "deploy"
+        ]
+    },
+    {
+        "nome": "Microsserviços",
+        "descricao": "Abordagem arquitetural que estrutura uma aplicação como uma coleção de serviços pequenos e independentes.",
+        "data_criacao": "2005",
+        "link": "https://martinfowler.com/articles/microservices.html",
+        "tags": [
+            "arquitetura",
+            "distributed system",
+            "desacoplamento",
+            "escalabilidade"
+        ]
+    },
+    {
+        "nome": "Git",
+        "descricao": "Sistema de controle de versão distribuído projetado para lidar com tudo, desde pequenos a grandes projetos, com velocidade e eficiência.",
+        "data_criacao": "2005",
+        "link": "https://git-scm.com/",
+        "tags": [
+            "controle de versão",
+            "SCM",
+            "colaboração",
+            "tooling"
+        ]
+    }
+]
